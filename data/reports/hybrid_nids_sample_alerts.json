@@ -1,0 +1,1002 @@
+[
+  {
+    "alert_id": "8a1e89d1-7739-400d-922e-178a0cd3bb8b",
+    "timestamp": "2026-12-12T09:08:27.976764+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": -0.05986655984755773,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "85f28057-05a2-491f-af39-064f2f372eb7",
+    "timestamp": "2026-12-12T09:08:27.976764+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.06167921839944435,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "3112e288-17a7-4d34-91cd-8e424389c86d",
+    "timestamp": "2026-12-12T09:08:27.976764+00:00",
+    "actual_category": "BENIGN",
+    "predicted_category": "BENIGN",
+    "anomaly_score": 0.001157318834085319,
+    "rf_confidence": 1.0,
+    "decision": "SUSPICIOUS_UNKNOWN",
+    "severity": "MEDIUM"
+  },
+  {
+    "alert_id": "26534562-35b8-4912-a4bf-ce7b8e7ce0d2",
+    "timestamp": "2026-12-12T09:08:27.976764+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.14770539028642082,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "b395d639-de5e-4d34-ae4a-f6fb727d46f0",
+    "timestamp": "2026-12-12T09:08:27.976764+00:00",
+    "actual_category": "Brute Force",
+    "predicted_category": "Brute Force",
+    "anomaly_score": -0.11776587663629584,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "17b4775b-ad82-47fd-a38b-aac68e48f287",
+    "timestamp": "2026-12-12T09:08:27.976764+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.0687720550787757,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "3dcfe83f-6e6b-435f-9860-764fecfc4f4e",
+    "timestamp": "2026-12-12T09:08:27.976764+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": 0.05194429945098211,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "7e22cdad-fe53-48cd-a699-aa6d25d69033",
+    "timestamp": "2026-12-12T09:08:27.976764+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.05608314196760972,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "ac4e555b-5beb-4481-a077-672075f00541",
+    "timestamp": "2026-12-12T09:08:27.976764+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": -0.10068439800639267,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "a31e39a4-826a-4122-b434-59b1167ce9aa",
+    "timestamp": "2026-12-12T09:08:27.976764+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.058371670747756066,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "e3b5c979-22ad-4a44-a627-81e764600ff5",
+    "timestamp": "2026-12-12T09:08:27.976764+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.048702909433006814,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "706802e1-b6a1-4286-a8c4-cc2aaf4b4160",
+    "timestamp": "2026-12-12T09:08:27.976764+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": -0.07188369168154923,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "ed33f9dc-0012-4e01-a9af-6a888740acab",
+    "timestamp": "2026-12-12T09:08:27.976764+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.14036245281875848,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "7706cc10-4293-4750-b364-5f59fc35dc2b",
+    "timestamp": "2026-12-12T09:08:27.976764+00:00",
+    "actual_category": "BENIGN",
+    "predicted_category": "BENIGN",
+    "anomaly_score": -0.020371680626474598,
+    "rf_confidence": 1.0,
+    "decision": "SUSPICIOUS_UNKNOWN",
+    "severity": "MEDIUM"
+  },
+  {
+    "alert_id": "a48d09d2-d420-4880-8d2b-fef2be1520f2",
+    "timestamp": "2026-12-12T09:08:27.976764+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.1365456307954015,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "18a236fc-ebf4-41e2-b8da-fbf1920ab07d",
+    "timestamp": "2026-12-12T09:08:27.976764+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.017544124388054527,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "87315fd7-ab49-4a94-9d96-c875b975758b",
+    "timestamp": "2026-12-12T09:08:27.976764+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": 0.12016221909714797,
+    "rf_confidence": 0.9966666666666667,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "f5ec7736-79b8-45d3-951e-bf26efa3807c",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "Bot",
+    "predicted_category": "Bot",
+    "anomaly_score": -0.11862823935680428,
+    "rf_confidence": 0.5033333333333333,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "49b41a60-1678-46ac-8630-0fa669455153",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.14654651854285206,
+    "rf_confidence": 0.97,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "5e67ae9e-df68-4093-9055-1cf918949716",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.10550396921998029,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "5677eb7c-d454-4409-8cf5-f84b7a1bf61d",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": 0.127286456897569,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "eeaecf1d-653e-45a9-adef-426c5f391d5b",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "Brute Force",
+    "predicted_category": "Brute Force",
+    "anomaly_score": -0.11637204938119394,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "4bbe723f-0f21-4083-8143-190c89b5a66a",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.12281599220680778,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "6ee08811-5313-40b9-9b95-7be48450b36a",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.12165228581550924,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "19fd2ced-04a9-4bae-9b0a-1b25853f3474",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.08067332816979111,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "8508671f-233a-4340-87c7-92dc9918ac7f",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "BENIGN",
+    "predicted_category": "BENIGN",
+    "anomaly_score": 0.08227215872735505,
+    "rf_confidence": 0.9966666666666667,
+    "decision": "SUSPICIOUS_UNKNOWN",
+    "severity": "MEDIUM"
+  },
+  {
+    "alert_id": "3ab814e2-e0ef-41ee-8fe9-ddce1a68c5da",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.052518764932915074,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "32e9ca51-bdd1-4fef-855a-80c5d3218cae",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "BENIGN",
+    "predicted_category": "BENIGN",
+    "anomaly_score": -0.03823630632746167,
+    "rf_confidence": 1.0,
+    "decision": "SUSPICIOUS_UNKNOWN",
+    "severity": "MEDIUM"
+  },
+  {
+    "alert_id": "3ecc9638-ec95-479d-b25a-b94b5f8f0324",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": -0.054292379834982085,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "ef649ef4-cf22-43cd-b4e5-8acbb304d0b3",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "BENIGN",
+    "predicted_category": "BENIGN",
+    "anomaly_score": -0.0668715157752926,
+    "rf_confidence": 1.0,
+    "decision": "SUSPICIOUS_UNKNOWN",
+    "severity": "MEDIUM"
+  },
+  {
+    "alert_id": "91758465-f7c4-4a92-bd3b-f7fc0249b4e4",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "Brute Force",
+    "predicted_category": "Brute Force",
+    "anomaly_score": -0.11739554575833583,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "534065aa-8d0b-4653-8d81-ef4237ccd5c4",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.12899093225962488,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "30c1a770-64f6-439d-9a97-a9c935fdacce",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.07367463996729529,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "70e309ad-c74a-4e87-be80-edad7226090c",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "BENIGN",
+    "predicted_category": "BENIGN",
+    "anomaly_score": -0.04061468097441584,
+    "rf_confidence": 1.0,
+    "decision": "SUSPICIOUS_UNKNOWN",
+    "severity": "MEDIUM"
+  },
+  {
+    "alert_id": "ed0ad3b6-437e-4cc4-a1ba-e8e72ff9d0ca",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.07542490255185186,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "69ce00b1-506a-49b4-ad04-7779697ff70c",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": -0.05651104174434263,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "14232342-679b-4e0c-932d-48224bea29b9",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": -0.05894448988328549,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "906eacc8-f1af-484e-a0f8-5ca995518d3f",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.1371742291433789,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "95974525-f485-427e-8282-bd012b1ffb42",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.03628952371184313,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "a7862c0f-9d41-4e18-9a6f-4c05a76de3e0",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "BENIGN",
+    "predicted_category": "BENIGN",
+    "anomaly_score": -0.013651176820365485,
+    "rf_confidence": 1.0,
+    "decision": "SUSPICIOUS_UNKNOWN",
+    "severity": "MEDIUM"
+  },
+  {
+    "alert_id": "e982f5ca-4c9c-420b-b3c6-a57f542b1a45",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "Brute Force",
+    "predicted_category": "Brute Force",
+    "anomaly_score": -0.11558527847365413,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "dad09d45-0d1c-4b27-a0a2-e0c24b4c70ad",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.057352103986226366,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "98155cfd-6247-4aac-ab8e-d122e7cdd310",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.05345372931617953,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "c44a1c87-b7df-4ec6-b494-22600a748575",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": -0.1527697258329765,
+    "rf_confidence": 0.9866666666666667,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "91e4a0d1-140e-4ea0-93fb-71c44c76e9f6",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": -0.04981705123670749,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "de38e4f5-9257-4c3c-97a2-d8a86e999672",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.0397141713195337,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "52a9a283-8ae7-4cc5-a845-6a4dec9500d2",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": -0.10068439800639267,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "b8a5f4d6-0dee-47dc-82d9-fcb3eb2c5e58",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.06255604940312381,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "d022790a-0fb6-47d4-961e-6d136fd362f1",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.03785121312215789,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "ca160f42-a3b0-4d5c-82a1-44049e61afe5",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.05912234261937205,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "eb2539ac-0ea8-459e-a934-8028817238ee",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "BENIGN",
+    "predicted_category": "BENIGN",
+    "anomaly_score": -0.02220093445321103,
+    "rf_confidence": 0.98,
+    "decision": "SUSPICIOUS_UNKNOWN",
+    "severity": "MEDIUM"
+  },
+  {
+    "alert_id": "01b60a39-3ca2-4c2d-a679-c225046400f6",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "Web Attack",
+    "predicted_category": "Web Attack",
+    "anomaly_score": -0.10833161526123974,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "54daa9db-a972-4f13-98d2-416753a5d7a8",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "BENIGN",
+    "predicted_category": "BENIGN",
+    "anomaly_score": -0.04565440111224084,
+    "rf_confidence": 1.0,
+    "decision": "SUSPICIOUS_UNKNOWN",
+    "severity": "MEDIUM"
+  },
+  {
+    "alert_id": "c331594f-32d4-45a9-afd9-fc1a947a17e4",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.06429546777762057,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "3dfcecd0-6c8e-4410-8ea6-97a4da85501b",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.09799163608868067,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "1a6a8700-83df-455f-9f3d-391472cae934",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": -0.057724115463741676,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "20081d83-eef6-4d48-a63e-df534bcf14c9",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.046797180241548886,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "158b811f-95dd-4508-9e9c-398010d132ac",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": -0.11089223520454461,
+    "rf_confidence": 0.9966666666666667,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "4ef8a465-4ebb-4f28-86b3-e3aaf1e77046",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.06239690574941925,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "c74c80a5-fc10-4903-a30a-64986bc3f376",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.13163411005961068,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "8f607703-e19a-421e-abff-a9ed3aba0741",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.13152796510667525,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "1c562829-d8b4-4b02-b8fc-9e198cfed5c3",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.08562264952247989,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "72eab788-19b0-47b5-81b3-5ad7a2724658",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": -0.10887950415065739,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "70e4d4e2-301e-49f5-be2c-b47bf413ba66",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": 0.05707123168582795,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "d4348b21-f7ca-4bc3-bb9d-99b2af445571",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.05448738356159566,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "ef273893-cd08-41c2-9931-2019f542f8c5",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.13891392570546496,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "85c4a735-76da-4174-8d9f-2d9a1514238b",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": -0.11015150260914292,
+    "rf_confidence": 0.9933333333333333,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "d767021f-5e5b-4b5f-a5d6-bc4ab588dd70",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": 0.0865618582545934,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "9c57c85f-1a5d-4340-af25-16a213f78bbe",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "Web Attack",
+    "predicted_category": "Web Attack",
+    "anomaly_score": -0.110655059682855,
+    "rf_confidence": 0.9966666666666667,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "706bb1f3-7836-4e7c-8093-aee163c3e03c",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.0030878397246029143,
+    "rf_confidence": 0.9966666666666667,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "bfade3f6-9c39-4c14-b8cf-647e64141994",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "BENIGN",
+    "predicted_category": "BENIGN",
+    "anomaly_score": -0.06181727688874722,
+    "rf_confidence": 1.0,
+    "decision": "SUSPICIOUS_UNKNOWN",
+    "severity": "MEDIUM"
+  },
+  {
+    "alert_id": "7ca6f661-5676-4301-bd85-c68bef1315c0",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": -0.028930969156120034,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "22f9d1f1-5bec-467a-90af-58030e79f840",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.045506523633289,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "d0c8f1d2-777e-4c20-b1b7-dbc14ab08d08",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.06294910604024051,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "49d14333-f52b-4a34-ac42-460246ead4cd",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "Brute Force",
+    "predicted_category": "Brute Force",
+    "anomaly_score": -0.1150808211482528,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "f4c7ce45-1b39-4986-94c3-fc88a95a6e26",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.12667356718144374,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "091172c0-3057-4906-bcd9-d4f27a1ba622",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "BENIGN",
+    "predicted_category": "BENIGN",
+    "anomaly_score": -0.054601999309619176,
+    "rf_confidence": 0.9208233576725081,
+    "decision": "SUSPICIOUS_UNKNOWN",
+    "severity": "MEDIUM"
+  },
+  {
+    "alert_id": "e4b7fba1-f50a-43e4-a8b3-aa936b0f65ff",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "BENIGN",
+    "predicted_category": "BENIGN",
+    "anomaly_score": 0.029957303818444192,
+    "rf_confidence": 1.0,
+    "decision": "SUSPICIOUS_UNKNOWN",
+    "severity": "MEDIUM"
+  },
+  {
+    "alert_id": "4e81e9af-03ae-4f8c-ab28-89c7c3576f37",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.11388985304155214,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "df345864-03cb-42a4-a441-a15b6d172ee1",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.043677106125726506,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "c94701ad-5cb4-410d-819e-1566d80f15c6",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.03765059227309908,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "bbdb1dfb-7b67-44fb-bc7e-bd726e0d2718",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.061892914950030575,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "114ac008-ed9a-4f0a-b74d-d36fbac03a0d",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.05443976075726692,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "0e2468a9-26c6-4342-b355-f08a4dd804c1",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.058371670747756066,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "993cbe16-76c1-489c-86a0-e259b4cd039c",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.12873457816424905,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "0299db13-9fa3-4023-92ed-8ca370ad2593",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "Brute Force",
+    "predicted_category": "Brute Force",
+    "anomaly_score": -0.11688013379734474,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "fa7f31cd-c8a6-4ba3-8dca-a1dd6c1af243",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.13138387458587059,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "daa6240a-8b54-4941-ae44-59fb4fc49901",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": -0.06108820580915836,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "3f0ef94d-8e3a-4acf-abff-9f5b915dd1ee",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.06108262435432732,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "747c8fc0-3428-4e1d-98cf-d82534f9e9d4",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.1397766006540423,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "1370767c-e7da-4cf6-aae8-79cf7abd2ddc",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "PortScan",
+    "predicted_category": "PortScan",
+    "anomaly_score": -0.1184504319169894,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "b47c2b29-fb1f-4f97-bf74-c6f63c1d6aba",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "BENIGN",
+    "predicted_category": "BENIGN",
+    "anomaly_score": -0.06701204242115688,
+    "rf_confidence": 1.0,
+    "decision": "SUSPICIOUS_UNKNOWN",
+    "severity": "MEDIUM"
+  },
+  {
+    "alert_id": "41f8a885-db9d-404c-bb79-9861d4c13fb8",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.058521045322093346,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "c61ac3db-aa06-4c71-9cd2-2873a088c4b7",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.1330461329724682,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "566a44e6-10d2-4f95-b7d4-d73c49e4d734",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "BENIGN",
+    "predicted_category": "BENIGN",
+    "anomaly_score": -0.0643385107758816,
+    "rf_confidence": 1.0,
+    "decision": "SUSPICIOUS_UNKNOWN",
+    "severity": "MEDIUM"
+  },
+  {
+    "alert_id": "9897473d-ce5c-455c-b7c6-d6d4c28bc84b",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.13947343877761909,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "4837c206-597a-4f38-8789-30fac1e53685",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DDoS",
+    "predicted_category": "DDoS",
+    "anomaly_score": -0.1277056504681946,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK",
+    "severity": "HIGH"
+  },
+  {
+    "alert_id": "68818785-771c-463d-989d-da1dbd767e7c",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.12358406848247383,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "alert_id": "b7bb7116-b381-45ab-a3ee-8f76ab97a260",
+    "timestamp": "2026-12-12T09:08:27.977962+00:00",
+    "actual_category": "BENIGN",
+    "predicted_category": "BENIGN",
+    "anomaly_score": -0.00043701424582553994,
+    "rf_confidence": 1.0,
+    "decision": "SUSPICIOUS_UNKNOWN",
+    "severity": "MEDIUM"
+  },
+  {
+    "alert_id": "b227928e-59ec-4f92-a032-bb43a7bd4932",
+    "timestamp": "2026-12-12T09:08:27.979465+00:00",
+    "actual_category": "DoS",
+    "predicted_category": "DoS",
+    "anomaly_score": 0.07609210315153903,
+    "rf_confidence": 1.0,
+    "decision": "KNOWN_ATTACK_WITH_ANOMALY",
+    "severity": "CRITICAL"
+  }
+]

@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Raw & processed datasets (large binary files)
+dataset/
+data/processed/*.parquet
+data/processed/*.csv
+data/processed/*.npy
+
+# Trained model binaries
+models/**/*.joblib
+models/**/*.pkl
+models/*.joblib
+models/*.pkl
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env

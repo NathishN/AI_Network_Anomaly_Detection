@@ -1,0 +1,41 @@
+{
+  "training_shape": [
+    322819,
+    45
+  ],
+  "testing_shape": [
+    80705,
+    45
+  ],
+  "benign_training_flows": 198313,
+  "lof_training_sample": [
+    50000,
+    45
+  ],
+  "sample_seed": 42,
+  "n_neighbors": 35,
+  "contamination": "auto",
+  "novelty": true,
+  "scaler": "RobustScaler",
+  "precision": 0.7502260261587608,
+  "recall": 0.3998907665617169,
+  "f1": 0.5217008613282478,
+  "roc_auc": 0.7768040519370102,
+  "pr_auc": 0.6875799415364146,
+  "confusion_matrix": [
+    [
+      45435,
+      4144
+    ],
+    [
+      18679,
+      12447
+    ]
+  ],
+  "true_negative": 45435,
+  "false_positive": 4144,
+  "false_negative": 18679,
+  "true_positive": 12447,
+  "model_path": "C:\\Users\\nathi\\Downloads\\Desktop\\Ai-network_detection\\models\\lof_model.pkl",
+  "predictions_path": "C:\\Users\\nathi\\Downloads\\Desktop\\Ai-network_detection\\data\\reports\\lof_predictions.csv"
+}

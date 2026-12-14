@@ -1,0 +1,265 @@
+{
+  "structure_before_cleaning": {
+    "initial_rows": 405631,
+    "initial_columns": 81,
+    "num_flow_features": 77,
+    "memory_usage_mb": 103.13,
+    "key_feature_summary": {
+      "Flow Duration": {
+        "mean": 24164462.2,
+        "std": 39709588.71,
+        "min": -1.0,
+        "50%": 348922.0,
+        "max": 119999965.0
+      },
+      "Total Fwd Packets": {
+        "mean": 8.2,
+        "std": 484.04,
+        "min": 1.0,
+        "50%": 3.0,
+        "max": 214125.0
+      },
+      "Total Backward Packets": {
+        "mean": 8.47,
+        "std": 645.31,
+        "min": 0.0,
+        "50%": 2.0,
+        "max": 283900.0
+      },
+      "Flow Bytes/s": {
+        "mean": 385127.31,
+        "std": 7915048.12,
+        "min": -12000000.0,
+        "50%": 1051.66,
+        "max": 2070000000.0
+      },
+      "Flow Packets/s": {
+        "mean": 14909.8,
+        "std": 105324.98,
+        "min": -2000000.0,
+        "50%": 18.61,
+        "max": 4000000.0
+      }
+    },
+    "initial_label_counts": {
+      "Benign": 249999,
+      "DDoS": 60000,
+      "DoS Hulk": 60000,
+      "DoS GoldenEye": 10286,
+      "FTP-Patator": 5931,
+      "DoS slowloris": 5385,
+      "DoS Slowhttptest": 5228,
+      "SSH-Patator": 3219,
+      "PortScan": 1956,
+      "Web Attack - Brute Force": 1470,
+      "Bot": 1437,
+      "Web Attack - XSS": 652,
+      "Infiltration": 36,
+      "Web Attack - SQL Injection": 21,
+      "Heartbleed": 11
+    },
+    "initial_category_counts": {
+      "BENIGN": 249999,
+      "DoS": 80910,
+      "DDoS": 60000,
+      "Brute Force": 9150,
+      "Web Attack": 2143,
+      "PortScan": 1956,
+      "Bot": 1437,
+      "Infiltration": 36
+    }
+  },
+  "cleaning_summary": {
+    "rows_before_cleaning": 405631,
+    "missing_values_before": 0,
+    "missing_columns_before": {},
+    "infinite_values_before": 0,
+    "infinite_columns_before": {},
+    "total_imputed_cells": 0,
+    "imputed_medians": {},
+    "invalid_negative_rows_removed": 14,
+    "duplicate_rows_removed": 2093,
+    "rows_after_cleaning": 403524,
+    "remaining_missing_values": 0,
+    "remaining_infinite_values": 0
+  },
+  "cleaned_category_counts": {
+    "BENIGN": 247892,
+    "DoS": 80910,
+    "DDoS": 60000,
+    "Brute Force": 9150,
+    "Web Attack": 2143,
+    "PortScan": 1956,
+    "Bot": 1437,
+    "Infiltration": 36
+  },
+  "feature_analysis": {
+    "top_15_variance_features": {
+      "Fwd IAT Total": 1585159959885562.8,
+      "Flow Duration": 1581991947762547.8,
+      "Idle Max": 1158455464475184.2,
+      "Fwd IAT Max": 1156589930256402.5,
+      "Flow IAT Max": 1149859652050153.2,
+      "Idle Mean": 1089015533010944.0,
+      "Idle Min": 1075488335370377.4,
+      "Bwd IAT Total": 983690334332606.4,
+      "Bwd IAT Max": 517910286621938.9,
+      "Fwd IAT Std": 189022836097024.0,
+      "Fwd IAT Mean": 146951198736384.0,
+      "Flow IAT Std": 118093649018880.0,
+      "Fwd IAT Min": 117816855359970.19,
+      "Bwd IAT Mean": 116231604535296.0,
+      "Bwd IAT Min": 90873961363104.69
+    },
+    "top_5_variance_features": {
+      "Fwd IAT Total": 1585159959885562.8,
+      "Flow Duration": 1581991947762547.8,
+      "Idle Max": 1158455464475184.2,
+      "Fwd IAT Max": 1156589930256402.5,
+      "Flow IAT Max": 1149859652050153.2
+    },
+    "zero_variance_columns": [
+      "Bwd PSH Flags",
+      "Bwd URG Flags",
+      "Bwd Avg Bulk Rate",
+      "Bwd Avg Packets/Bulk",
+      "Fwd Avg Packets/Bulk",
+      "Fwd Avg Bytes/Bulk",
+      "Bwd Avg Bytes/Bulk",
+      "Fwd Avg Bulk Rate"
+    ],
+    "active_non_constant_features": 69,
+    "high_correlation_threshold": 0.95,
+    "num_high_correlation_pairs": 60,
+    "top_high_correlation_pairs": [
+      {
+        "feature_a": "Total Fwd Packets",
+        "feature_b": "Subflow Fwd Packets",
+        "correlation": 1.0
+      },
+      {
+        "feature_a": "Total Backward Packets",
+        "feature_b": "Subflow Bwd Packets",
+        "correlation": 1.0
+      },
+      {
+        "feature_a": "Fwd Packets Length Total",
+        "feature_b": "Subflow Fwd Bytes",
+        "correlation": 1.0
+      },
+      {
+        "feature_a": "Bwd Packets Length Total",
+        "feature_b": "Subflow Bwd Bytes",
+        "correlation": 1.0
+      },
+      {
+        "feature_a": "Fwd Packet Length Mean",
+        "feature_b": "Avg Fwd Segment Size",
+        "correlation": 1.0
+      },
+      {
+        "feature_a": "Bwd Packet Length Mean",
+        "feature_b": "Avg Bwd Segment Size",
+        "correlation": 1.0
+      },
+      {
+        "feature_a": "Fwd PSH Flags",
+        "feature_b": "SYN Flag Count",
+        "correlation": 1.0
+      },
+      {
+        "feature_a": "Fwd URG Flags",
+        "feature_b": "CWE Flag Count",
+        "correlation": 1.0
+      },
+      {
+        "feature_a": "Total Fwd Packets",
+        "feature_b": "Total Backward Packets",
+        "correlation": 0.9991
+      },
+      {
+        "feature_a": "Total Fwd Packets",
+        "feature_b": "Subflow Bwd Packets",
+        "correlation": 0.9991
+      },
+      {
+        "feature_a": "Total Backward Packets",
+        "feature_b": "Bwd Packets Length Total",
+        "correlation": 0.9991
+      },
+      {
+        "feature_a": "Total Backward Packets",
+        "feature_b": "Subflow Fwd Packets",
+        "correlation": 0.9991
+      },
+      {
+        "feature_a": "Total Backward Packets",
+        "feature_b": "Subflow Bwd Bytes",
+        "correlation": 0.9991
+      },
+      {
+        "feature_a": "Bwd Packets Length Total",
+        "feature_b": "Subflow Bwd Packets",
+        "correlation": 0.9991
+      },
+      {
+        "feature_a": "Subflow Fwd Packets",
+        "feature_b": "Subflow Bwd Packets",
+        "correlation": 0.9991
+      },
+      {
+        "feature_a": "Subflow Bwd Packets",
+        "feature_b": "Subflow Bwd Bytes",
+        "correlation": 0.9991
+      },
+      {
+        "feature_a": "Total Fwd Packets",
+        "feature_b": "Bwd Packets Length Total",
+        "correlation": 0.999
+      },
+      {
+        "feature_a": "Total Fwd Packets",
+        "feature_b": "Subflow Bwd Bytes",
+        "correlation": 0.999
+      },
+      {
+        "feature_a": "Bwd Packets Length Total",
+        "feature_b": "Subflow Fwd Packets",
+        "correlation": 0.999
+      },
+      {
+        "feature_a": "Flow IAT Max",
+        "feature_b": "Fwd IAT Max",
+        "correlation": 0.999
+      }
+    ]
+  },
+  "generated_figures": [
+    "C:\\Users\\nathi\\Downloads\\Desktop\\Ai-network_detection\\data\\reports\\figures\\01_traffic_distribution.png",
+    "C:\\Users\\nathi\\Downloads\\Desktop\\Ai-network_detection\\data\\reports\\figures\\02_flow_duration_distribution.png",
+    "C:\\Users\\nathi\\Downloads\\Desktop\\Ai-network_detection\\data\\reports\\figures\\03_fwd_vs_bwd_packets.png",
+    "C:\\Users\\nathi\\Downloads\\Desktop\\Ai-network_detection\\data\\reports\\figures\\04_flow_bytes_per_sec.png",
+    "C:\\Users\\nathi\\Downloads\\Desktop\\Ai-network_detection\\data\\reports\\figures\\05_feature_correlation_heatmap.png"
+  ],
+  "outputs": {
+    "cleaned_parquet": "C:\\Users\\nathi\\Downloads\\Desktop\\Ai-network_detection\\data\\processed\\cic_ids2017_cleaned.parquet",
+    "cleaned_csv": "C:\\Users\\nathi\\Downloads\\Desktop\\Ai-network_detection\\data\\processed\\cic_ids2017_cleaned.csv"
+  },
+  "practical_assignment_answers": {
+    "exercise_1_total_flows_before": 405631,
+    "exercise_1_total_flows_cleaned": 403524,
+    "exercise_2_missing_values_before": 0,
+    "exercise_2_infinite_values_before": 0,
+    "exercise_3_duplicate_records_removed": 2093,
+    "exercise_3_invalid_negative_records_removed": 14,
+    "exercise_4_top_5_variance_features": {
+      "Fwd IAT Total": 1585159959885562.8,
+      "Flow Duration": 1581991947762547.8,
+      "Idle Max": 1158455464475184.2,
+      "Fwd IAT Max": 1156589930256402.5,
+      "Flow IAT Max": 1149859652050153.2
+    },
+    "exercise_5_traffic_distribution_graph": "C:\\Users\\nathi\\Downloads\\Desktop\\Ai-network_detection\\data\\reports\\figures\\01_traffic_distribution.png",
+    "exercise_6_cleaned_csv_path": "C:\\Users\\nathi\\Downloads\\Desktop\\Ai-network_detection\\data\\processed\\cic_ids2017_cleaned.csv"
+  }
+}

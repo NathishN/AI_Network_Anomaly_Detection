@@ -1,0 +1,55 @@
+{
+  "test_rows": 80705,
+  "num_features": 45,
+  "anomaly_detector": "isolation_forest",
+  "anomaly_threshold": -0.06921148878236971,
+  "final_decision_distribution": {
+    "BENIGN": 42193,
+    "KNOWN_ATTACK_WITH_ANOMALY": 21577,
+    "KNOWN_ATTACK": 9562,
+    "SUSPICIOUS_UNKNOWN": 7373
+  },
+  "severity_distribution": {
+    "LOW": 42193,
+    "CRITICAL": 21577,
+    "HIGH": 9562,
+    "MEDIUM": 7373
+  },
+  "predicted_category_distribution": {
+    "BENIGN": 49566,
+    "DoS": 16160,
+    "DDoS": 11990,
+    "Brute Force": 1821,
+    "Web Attack": 422,
+    "PortScan": 383,
+    "Bot": 357,
+    "Infiltration": 6
+  },
+  "assignment_metrics": {
+    "benign_flows": 42193,
+    "suspicious_unknown_flows": 7373,
+    "known_attack_only": 9562,
+    "known_attack_with_anomaly": 21577,
+    "total_known_attacks": 31139,
+    "total_alerts_generated": 38512
+  },
+  "suspicious_unknown_actual_breakdown": {
+    "BENIGN": 7364,
+    "DoS": 3,
+    "DDoS": 3,
+    "PortScan": 2,
+    "Infiltration": 1
+  },
+  "true_attacks_rescued_by_anomaly_detector": 9,
+  "hybrid_binary_confusion": {
+    "tn": 42112,
+    "fp": 7467,
+    "fn": 81,
+    "tp": 31045,
+    "attack_detection_recall": 0.997398
+  },
+  "outputs": {
+    "results_csv": "C:\\Users\\nathi\\Downloads\\Desktop\\Ai-network_detection\\data\\reports\\hybrid_nids_results.csv",
+    "sample_alerts_json": "C:\\Users\\nathi\\Downloads\\Desktop\\Ai-network_detection\\data\\reports\\hybrid_nids_sample_alerts.json"
+  }
+}

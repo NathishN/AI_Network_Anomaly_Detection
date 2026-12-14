@@ -1,0 +1,253 @@
+{
+  "model": "RandomForestClassifier",
+  "hyperparameters": {
+    "n_estimators": 300,
+    "max_features": "sqrt",
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "class_weight": "balanced_subsample",
+    "random_state": 42
+  },
+  "train_samples": 322819,
+  "test_samples": 80705,
+  "num_features": 45,
+  "classes": [
+    "BENIGN",
+    "Bot",
+    "Brute Force",
+    "DDoS",
+    "DoS",
+    "Infiltration",
+    "PortScan",
+    "Web Attack"
+  ],
+  "train_seconds": 247.15,
+  "inference_seconds": 5.69,
+  "overall_metrics": {
+    "accuracy": 0.9974970571835698,
+    "balanced_accuracy": 0.9721674695804381,
+    "macro_precision": 0.9716616316955363,
+    "macro_recall": 0.9721674695804381,
+    "macro_f1": 0.9699467425587937,
+    "weighted_f1": 0.9975497115886659,
+    "macro_roc_auc": 0.9997469499227558,
+    "weighted_roc_auc": 0.9999262275480263
+  },
+  "per_class_recall": {
+    "BENIGN": 0.9979225075132616,
+    "Bot": 0.9756944444444444,
+    "Brute Force": 0.9950819672131147,
+    "DDoS": 0.9989166666666667,
+    "DoS": 0.9968483500185391,
+    "Infiltration": 0.8571428571428571,
+    "PortScan": 0.9744245524296675,
+    "Web Attack": 0.9813084112149533
+  },
+  "per_class_report": {
+    "BENIGN": {
+      "precision": 0.9981842391962232,
+      "recall": 0.9979225075132616,
+      "f1_score": 0.9980533561954713,
+      "support": 49579
+    },
+    "Bot": {
+      "precision": 0.7871148459383753,
+      "recall": 0.9756944444444444,
+      "f1_score": 0.8713178294573644,
+      "support": 288
+    },
+    "Brute Force": {
+      "precision": 1.0,
+      "recall": 0.9950819672131147,
+      "f1_score": 0.9975349219391948,
+      "support": 1830
+    },
+    "DDoS": {
+      "precision": 0.9997497914929108,
+      "recall": 0.9989166666666667,
+      "f1_score": 0.9993330554397666,
+      "support": 12000
+    },
+    "DoS": {
+      "precision": 0.9982054455445545,
+      "recall": 0.9968483500185391,
+      "f1_score": 0.9975264362129739,
+      "support": 16182
+    },
+    "Infiltration": {
+      "precision": 1.0,
+      "recall": 0.8571428571428571,
+      "f1_score": 0.9230769230769231,
+      "support": 7
+    },
+    "PortScan": {
+      "precision": 0.9947780678851175,
+      "recall": 0.9744245524296675,
+      "f1_score": 0.9844961240310077,
+      "support": 391
+    },
+    "Web Attack": {
+      "precision": 0.995260663507109,
+      "recall": 0.9813084112149533,
+      "f1_score": 0.9882352941176471,
+      "support": 428
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "BENIGN",
+      "Bot",
+      "Brute Force",
+      "DDoS",
+      "DoS",
+      "Infiltration",
+      "PortScan",
+      "Web Attack"
+    ],
+    "matrix": [
+      [
+        49476,
+        76,
+        0,
+        3,
+        22,
+        0,
+        2,
+        0
+      ],
+      [
+        7,
+        281,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        1821,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        11,
+        0,
+        0,
+        11987,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        50,
+        0,
+        0,
+        0,
+        16131,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        4,
+        0,
+        381,
+        0
+      ],
+      [
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        420
+      ]
+    ]
+  },
+  "top_15_features": [
+    {
+      "Feature": "Init Bwd Win Bytes",
+      "Importance": 0.06251500648753684
+    },
+    {
+      "Feature": "Fwd Packet Length Mean",
+      "Importance": 0.05945521219201055
+    },
+    {
+      "Feature": "Fwd Packets Length Total",
+      "Importance": 0.052154155649158415
+    },
+    {
+      "Feature": "Packet Length Mean",
+      "Importance": 0.04794499391963032
+    },
+    {
+      "Feature": "Fwd Packet Length Max",
+      "Importance": 0.047276610304736
+    },
+    {
+      "Feature": "Init Fwd Win Bytes",
+      "Importance": 0.043394674811770347
+    },
+    {
+      "Feature": "Flow IAT Max",
+      "Importance": 0.040808442591758344
+    },
+    {
+      "Feature": "Fwd Seg Size Min",
+      "Importance": 0.03916806869834466
+    },
+    {
+      "Feature": "Bwd Packet Length Max",
+      "Importance": 0.0390140194306201
+    },
+    {
+      "Feature": "Packet Length Variance",
+      "Importance": 0.03864529080809064
+    },
+    {
+      "Feature": "Fwd IAT Std",
+      "Importance": 0.03842359067676656
+    },
+    {
+      "Feature": "Flow Duration",
+      "Importance": 0.03516508194891853
+    },
+    {
+      "Feature": "Fwd IAT Mean",
+      "Importance": 0.03235704750444925
+    },
+    {
+      "Feature": "Flow IAT Std",
+      "Importance": 0.031621515055551025
+    },
+    {
+      "Feature": "Total Fwd Packets",
+      "Importance": 0.030712841865466883
+    }
+  ],
+  "elapsed_seconds": 259.6
+}

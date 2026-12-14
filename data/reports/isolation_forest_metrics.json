@@ -1,0 +1,39 @@
+{
+  "training_shape": [
+    322819,
+    45
+  ],
+  "testing_shape": [
+    80705,
+    45
+  ],
+  "training_normal": 198313,
+  "training_attack_held_out_from_fit": 124506,
+  "benign_rows_used_for_fit": 198313,
+  "contamination": "auto",
+  "n_estimators": 200,
+  "max_samples": "auto",
+  "random_state": 42,
+  "score_direction": "higher anomaly_score means more anomalous",
+  "precision": 0.8030847732807608,
+  "recall": 0.44496562359442265,
+  "f1": 0.5726453320102539,
+  "roc_auc": 0.8426534404975506,
+  "pr_auc": 0.7298192337424281,
+  "confusion_matrix": [
+    [
+      46183,
+      3396
+    ],
+    [
+      17276,
+      13850
+    ]
+  ],
+  "true_negative": 46183,
+  "false_positive": 3396,
+  "false_negative": 17276,
+  "true_positive": 13850,
+  "model_path": "C:\\Users\\nathi\\Downloads\\Desktop\\Ai-network_detection\\models\\isolation_forest.pkl",
+  "predictions_path": "C:\\Users\\nathi\\Downloads\\Desktop\\Ai-network_detection\\data\\reports\\isolation_forest_predictions.csv"
+}
